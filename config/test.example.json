@@ -1,0 +1,8 @@
+{
+  "TEST_SUPABASE_URL": "https://YOUR-TEST-PROJECT-REF.supabase.co",
+  "TEST_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_YOUR_TEST_KEY",
+  "TEST_USER_A_EMAIL": "user-a@example.com",
+  "TEST_USER_A_PASSWORD": "change-me-123",
+  "TEST_USER_B_EMAIL": "user-b@example.com",
+  "TEST_USER_B_PASSWORD": "change-me-456"
+}
